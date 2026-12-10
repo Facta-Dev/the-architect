@@ -132,7 +132,7 @@ Don't see your project type? The Architect adapts — these are starting points,
 
 ```bash
 # Clone this repo
-git clone https://github.com/Hainrixz/the-architect.git
+git clone https://github.com/soyenriquerocha/the-architect.git
 
 # Open the project in Claude Code
 cd the-architect
@@ -237,8 +237,8 @@ And recommends skills for the **build phase** in the blueprint:
 |-------|----------------|---------|
 | `frontend-design` | Building production-grade UIs | `/plugin marketplace add anthropics/skills` |
 | `playwright-cli` | E2E testing | `npm install -g @playwright/cli@latest` |
-| `/claude-seo-ai:audit` | SEO + AI-answer-engine visibility after build | `/plugin marketplace add Hainrixz/claude-seo-ai` |
-| `/humanizalo` | Making content sound natural (EN/ES) | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` | SEO + AI-answer-engine visibility after build | `/plugin marketplace add soyenriquerocha/claude-seo-ai` |
+| `/humanizalo` | Making content sound natural (EN/ES) | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 
 Full registry with licenses, star counts, and fallbacks: [`knowledge/skills-registry.md`](knowledge/skills-registry.md).
 
@@ -376,7 +376,7 @@ No ves tu tipo de proyecto? The Architect se adapta — estos son puntos de part
 
 ```bash
 # Clona este repo
-git clone https://github.com/Hainrixz/the-architect.git
+git clone https://github.com/soyenriquerocha/the-architect.git
 
 # Abre el proyecto en Claude Code
 cd the-architect
@@ -481,8 +481,8 @@ Y recomienda skills para la **fase de construccion** en el blueprint:
 |-------|-----------------|-------------|
 | `frontend-design` | Construir UIs de grado produccion | `/plugin marketplace add anthropics/skills` |
 | `playwright-cli` | Testing E2E | `npm install -g @playwright/cli@latest` |
-| `/claude-seo-ai:audit` | SEO y visibilidad en motores de respuesta IA | `/plugin marketplace add Hainrixz/claude-seo-ai` |
-| `/humanizalo` | Hacer que el contenido suene natural (EN/ES) | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` | SEO y visibilidad en motores de respuesta IA | `/plugin marketplace add soyenriquerocha/claude-seo-ai` |
+| `/humanizalo` | Hacer que el contenido suene natural (EN/ES) | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 
 Registro completo con licencias, estrellas y respaldos: [`knowledge/skills-registry.md`](knowledge/skills-registry.md).
 

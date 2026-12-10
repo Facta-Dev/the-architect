@@ -63,8 +63,8 @@ self-contained blueprint; naming a skill the builder cannot install breaks that 
 | `emil-design-eng` | Frontend Architecture | Anything with meaningful motion or transitions | `emilkowalski/skills` | ★21.6k · MIT | `npx skills@latest add emilkowalski/skills` |
 | `playwright-cli` | Testing Strategy, Build Order | E2E testing is in scope | `microsoft/playwright-cli` | ★12.2k · Apache-2.0 | `npm install -g @playwright/cli@latest`<br>`playwright-cli install --skills` |
 | `agent-browser` | Build Order | Project needs web content extraction or browser automation | `vercel-labs/agent-browser` | ★39.3k · Apache-2.0 | see §1 |
-| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Deployment, Build Order | Marketing sites, content platforms, any public-facing surface. Covers classic SEO **and** the GEO/AEO axis — being citable by AI answer engines | `Hainrixz/claude-seo-ai` | ★29 · MIT · *tododeia* | `/plugin marketplace add Hainrixz/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai`<br>`/reload-plugins` |
-| `/humanizalo` | Build Order (content step) | Project includes marketing copy or written content. Bilingual EN/ES | `Hainrixz/humanizalo` | ★82 · MIT · *tododeia* | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Deployment, Build Order | Marketing sites, content platforms, any public-facing surface. Covers classic SEO **and** the GEO/AEO axis — being citable by AI answer engines | `soyenriquerocha/claude-seo-ai` | ★29 · MIT · *tododeia* | `/plugin marketplace add soyenriquerocha/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai`<br>`/reload-plugins` |
+| `/humanizalo` | Build Order (content step) | Project includes marketing copy or written content. Bilingual EN/ES | `soyenriquerocha/humanizalo` | ★82 · MIT · *tododeia* | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 | `pdf` | Build Order | Project generates or parses PDFs | `anthropics/skills` | ★164.6k · first-party | see §1 |
 
 ---
@@ -146,5 +146,5 @@ In Section 14 (Skills to Use During Build), list each relevant skill with:
 |-------|-------------|-----|---------|
 | ui-ux-pro-max | Steps 2, 4 (design system, layouts) | Concrete palette, type scale, component style | `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` then `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill` |
 | frontend-design | Steps 4, 5, 10 (layouts, feature UI, landing) | Production-grade, distinctive UI | `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` |
-| /claude-seo-ai:audit | Step 11 (polish) | SEO + AI-answer-engine visibility before launch | `/plugin marketplace add Hainrixz/claude-seo-ai` then `/plugin install claude-seo-ai@claude-seo-ai` |
+| /claude-seo-ai:audit | Step 11 (polish) | SEO + AI-answer-engine visibility before launch | `/plugin marketplace add soyenriquerocha/claude-seo-ai` then `/plugin install claude-seo-ai@claude-seo-ai` |
 ```
