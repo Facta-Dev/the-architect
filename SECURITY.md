@@ -27,12 +27,12 @@ Fixes ship on the latest release. There are no backports.
 posted, and anyone reading the issue can copy it.
 
 **Preferred route — GitHub private vulnerability reporting.** Go to
-[the repo's Security tab](https://github.com/Hainrixz/the-architect/security) and choose
+[the repo's Security tab](https://github.com/soyenriquerocha/the-architect/security) and choose
 **Report a vulnerability**. The report is visible only to the maintainer, and a fix can be developed
 in a private fork before anything becomes public.
 
 **If that is unavailable to you,** contact the maintainer privately through
-[@Hainrixz](https://github.com/Hainrixz) or [tododeia.com](https://tododeia.com). Send a heads-up
+[@soyenriquerocha](https://github.com/soyenriquerocha) or [tododeia.com](https://tododeia.com). Send a heads-up
 first and the details second — do not put a payload in a public message.
 
 ### What to include

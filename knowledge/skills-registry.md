@@ -31,7 +31,7 @@ Skills de la fase de diseño — las usa El Arquitecto durante la entrevista.
 | `browser-harness` | 3 | Escalation: drives your **real logged-in Chrome** when the reference site is behind auth | `browser-use/browser-harness` | ★18.5k · MIT | Paste the setup prompt from the repo README (uses `uv`; Python requirement per the upstream README) |
 | `pdf` | 1 | Reads client-supplied spec PDFs, RFPs, and brand guides during discovery | `anthropics/skills` | ★181.7k · proprietary (source-available, first-party) | `/plugin marketplace add anthropics/skills`<br>`/plugin install document-skills@anthropic-agent-skills` |
 | `claude-api` | 2–4 | Current Claude model IDs, pricing, API parameters, tool use, MCP and agent SDK reference — **read before writing any Claude model ID, price, or API parameter** | `anthropics/skills` | ★181.7k · Apache-2.0 (this skill) | Bundled with Claude Code — nothing to install. Elsewhere: `/plugin marketplace add anthropics/skills`<br>`/plugin install claude-api@anthropic-agent-skills` |
-| `/abogado-del-diablo` | 3 | Gate B adversarial pre-mortem — attacks the drafted architecture from eight angles before the confirmation gate | `Hainrixz/abogado-del-diablo` | ★36 · MIT · *tododeia* | `/plugin marketplace add Hainrixz/abogado-del-diablo`<br>`/plugin install abogado-del-diablo@abogado-del-diablo` |
+| `/abogado-del-diablo` | 3 | Gate B adversarial pre-mortem — attacks the drafted architecture from eight angles before the confirmation gate | `soyenriquerocha/abogado-del-diablo` | ★36 · MIT · *tododeia* | `/plugin marketplace add soyenriquerocha/abogado-del-diablo`<br>`/plugin install abogado-del-diablo@abogado-del-diablo` |
 
 **Notes / Notas**
 
@@ -75,8 +75,8 @@ self-contained blueprint; naming a skill the builder cannot install breaks that 
 | `emil-design-eng` | Frontend Architecture | Anything with meaningful motion or transitions | `emilkowalski/skills` | ★46.9k · MIT | `npx skills@latest add emilkowalski/skills` |
 | `playwright-cli` | Testing Strategy, Build Order | E2E testing is in scope | `microsoft/playwright-cli` | ★14.3k · Apache-2.0 | `npm install -g @playwright/cli@latest`<br>`playwright-cli install --skills` |
 | `agent-browser` | Build Order | Project needs web content extraction or browser automation | `vercel-labs/agent-browser` | ★44.1k · Apache-2.0 | see §1 |
-| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Deployment, Build Order | Marketing sites, content platforms, any public-facing surface. Covers classic SEO **and** the GEO/AEO axis — being citable by AI answer engines | `Hainrixz/claude-seo-ai` | ★75 · MIT · *tododeia* | `/plugin marketplace add Hainrixz/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai`<br>`/reload-plugins` |
-| `/humanizalo` | Build Order (content step) | Project includes marketing copy or written content. Bilingual EN/ES | `Hainrixz/humanizalo` | ★93 · MIT · *tododeia* · **stale:** last push 2026-03-22 — re-check before recommending | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Deployment, Build Order | Marketing sites, content platforms, any public-facing surface. Covers classic SEO **and** the GEO/AEO axis — being citable by AI answer engines | `soyenriquerocha/claude-seo-ai` | ★75 · MIT · *tododeia* | `/plugin marketplace add soyenriquerocha/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai`<br>`/reload-plugins` |
+| `/humanizalo` | Build Order (content step) | Project includes marketing copy or written content. Bilingual EN/ES | `soyenriquerocha/humanizalo` | ★93 · MIT · *tododeia* · **stale:** last push 2026-03-22 — re-check before recommending | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 | `pdf` | Build Order | Project generates or parses PDFs | `anthropics/skills` | ★181.7k · proprietary (source-available, first-party) | see §1 |
 
 ---
@@ -158,5 +158,5 @@ In Section 18 (Skills to Use During Build), list each relevant skill with:
 |-------|-------------|-----|---------|
 | ui-ux-pro-max | Steps 2, 4 (design system, layouts) | Concrete palette, type scale, component style | `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` then `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill` |
 | frontend-design | Steps 4, 5, 10 (layouts, feature UI, landing) | Production-grade, distinctive UI | `/plugin marketplace add anthropics/skills` then `/plugin install example-skills@anthropic-agent-skills` |
-| /claude-seo-ai:audit | Step 11 (polish) | SEO + AI-answer-engine visibility before launch | `/plugin marketplace add Hainrixz/claude-seo-ai` then `/plugin install claude-seo-ai@claude-seo-ai` |
+| /claude-seo-ai:audit | Step 11 (polish) | SEO + AI-answer-engine visibility before launch | `/plugin marketplace add soyenriquerocha/claude-seo-ai` then `/plugin install claude-seo-ai@claude-seo-ai` |
 ```

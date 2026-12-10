@@ -15,8 +15,8 @@ body:
         **capability** on an existing shape — a booking flow, a payments rail, an agent loop — and
         those are much easier to land. Make the case that this is genuinely a different animal.
 
-        Before filing, skim [`knowledge/shapes/`](https://github.com/Hainrixz/the-architect/tree/main/knowledge/shapes)
-        and [`knowledge/capabilities/`](https://github.com/Hainrixz/the-architect/tree/main/knowledge/capabilities).
+        Before filing, skim [`knowledge/shapes/`](https://github.com/soyenriquerocha/the-architect/tree/main/knowledge/shapes)
+        and [`knowledge/capabilities/`](https://github.com/soyenriquerocha/the-architect/tree/main/knowledge/capabilities).
 
   - type: input
     id: name

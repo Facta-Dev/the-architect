@@ -260,7 +260,7 @@ rotting, and every build step a blueprint emits now has a definition of done.
 - **Plugin distribution.** Install without cloning:
 
   ```
-  /plugin marketplace add Hainrixz/the-architect
+  /plugin marketplace add soyenriquerocha/the-architect
   /plugin install the-architect@soyenriquerocha
   ```
 
@@ -477,13 +477,13 @@ First public release.
 - Corrected the `pdf` skill's description — it does extraction, manipulation, and forms, not visual
   design.
 
-[Unreleased]: https://github.com/Hainrixz/the-architect/compare/v2.6.0...HEAD
-[2.6.0]: https://github.com/Hainrixz/the-architect/compare/v2.5.0...v2.6.0
-[2.5.0]: https://github.com/Hainrixz/the-architect/compare/v2.4.0...v2.5.0
-[2.4.0]: https://github.com/Hainrixz/the-architect/compare/v2.3.0...v2.4.0
-[2.3.0]: https://github.com/Hainrixz/the-architect/compare/v2.2.0...v2.3.0
-[2.2.0]: https://github.com/Hainrixz/the-architect/compare/v2.1.0...v2.2.0
-[2.1.0]: https://github.com/Hainrixz/the-architect/compare/v2.0.1...v2.1.0
-[2.0.1]: https://github.com/Hainrixz/the-architect/compare/v2.0.0...v2.0.1
-[2.0.0]: https://github.com/Hainrixz/the-architect/compare/v1.0.0...v2.0.0
-[1.0.0]: https://github.com/Hainrixz/the-architect/releases/tag/v1.0.0
+[Unreleased]: https://github.com/soyenriquerocha/the-architect/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.5.0...v2.6.0
+[2.5.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.4.0...v2.5.0
+[2.4.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.3.0...v2.4.0
+[2.3.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.2.0...v2.3.0
+[2.2.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.1.0...v2.2.0
+[2.1.0]: https://github.com/soyenriquerocha/the-architect/compare/v2.0.1...v2.1.0
+[2.0.1]: https://github.com/soyenriquerocha/the-architect/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/soyenriquerocha/the-architect/compare/v1.0.0...v2.0.0
+[1.0.0]: https://github.com/soyenriquerocha/the-architect/releases/tag/v1.0.0

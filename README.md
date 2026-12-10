@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hainrixz/the-architect/releases/latest"><img src="https://img.shields.io/github/v/release/Hainrixz/the-architect?sort=semver&style=for-the-badge&label=release&color=blueviolet" alt="Latest release" /></a>
+  <a href="https://github.com/soyenriquerocha/the-architect/releases/latest"><img src="https://img.shields.io/github/v/release/soyenriquerocha/the-architect?sort=semver&style=for-the-badge&label=release&color=blueviolet" alt="Latest release" /></a>
   <img src="https://img.shields.io/badge/Claude_Code-Plugin-blueviolet?style=for-the-badge" alt="Claude Code Plugin" />
   <img src="https://img.shields.io/badge/Blueprints-Markdown-blue?style=for-the-badge" alt="Markdown Blueprints" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
@@ -48,7 +48,7 @@ It does **not** write application code. It designs systems and produces blueprin
 Two commands, inside any Claude Code session:
 
 ```
-/plugin marketplace add Hainrixz/the-architect
+/plugin marketplace add soyenriquerocha/the-architect
 /plugin install the-architect@soyenriquerocha
 ```
 
@@ -57,7 +57,7 @@ Then type `/architect` — **in any directory**. Your blueprints are written to 
 ### Clone (still works, exactly as in v1)
 
 ```bash
-git clone https://github.com/Hainrixz/the-architect.git
+git clone https://github.com/soyenriquerocha/the-architect.git
 cd the-architect
 claude
 ```
@@ -301,8 +301,8 @@ All optional. If one isn't installed, The Architect falls back to its own knowle
 |---|---|---|
 | `frontend-design` | Any project with a UI | `/plugin marketplace add anthropics/skills`<br>`/plugin install example-skills@anthropic-agent-skills` |
 | `playwright-cli` | E2E testing | `npm install -g @playwright/cli@latest`<br>`playwright-cli install --skills` |
-| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Public-facing surfaces — classic SEO **and** being citable by AI answer engines | `/plugin marketplace add Hainrixz/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai` |
-| `/humanizalo` | Marketing copy and written content (EN/ES) | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Public-facing surfaces — classic SEO **and** being citable by AI answer engines | `/plugin marketplace add soyenriquerocha/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai` |
+| `/humanizalo` | Marketing copy and written content (EN/ES) | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 
 Every recommended skill goes into blueprint Section 18 **with its install command** — naming a skill the builder can't install breaks the self-contained promise.
 
@@ -376,7 +376,7 @@ Custom archetypes you added under `knowledge/archetypes/`? Port them to `knowled
 
 ## Contributing
 
-Contributions welcome — open an [issue or PR](https://github.com/Hainrixz/the-architect/issues). The highest-value places to help:
+Contributions welcome — open an [issue or PR](https://github.com/soyenriquerocha/the-architect/issues). The highest-value places to help:
 
 - **New shapes** — a project type the 14 don't cover, in `knowledge/shapes/`
 - **Capabilities** — sharper decision matrices in `knowledge/capabilities/`
@@ -395,7 +395,7 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-## Built by [tododeia.com](https://tododeia.com) · [@soyenriquerocha](https://github.com/Hainrixz)
+## Built by [tododeia.com](https://tododeia.com) · [@soyenriquerocha](https://github.com/soyenriquerocha)
 
 ---
 ---
@@ -425,7 +425,7 @@ Claude Code lo construye →  lee el blueprint y arma el proyecto paso a paso
 Dos comandos, dentro de cualquier sesión de Claude Code:
 
 ```
-/plugin marketplace add Hainrixz/the-architect
+/plugin marketplace add soyenriquerocha/the-architect
 /plugin install the-architect@soyenriquerocha
 ```
 
@@ -434,7 +434,7 @@ Luego escribe `/architect` — **en cualquier directorio**. Tus blueprints se es
 ### Clon (sigue funcionando, igual que en v1)
 
 ```bash
-git clone https://github.com/Hainrixz/the-architect.git
+git clone https://github.com/soyenriquerocha/the-architect.git
 cd the-architect
 claude
 ```
@@ -678,8 +678,8 @@ Todas opcionales. Si alguna no está instalada, The Architect usa su propia base
 |---|---|---|
 | `frontend-design` | Cualquier proyecto con UI | `/plugin marketplace add anthropics/skills`<br>`/plugin install example-skills@anthropic-agent-skills` |
 | `playwright-cli` | Testing E2E | `npm install -g @playwright/cli@latest`<br>`playwright-cli install --skills` |
-| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Superficies públicas — SEO clásico **y** ser citable por motores de respuesta IA | `/plugin marketplace add Hainrixz/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai` |
-| `/humanizalo` | Copy de marketing y contenido escrito (EN/ES) | `git clone https://github.com/Hainrixz/humanizalo.git ~/.claude/skills/humanizalo` |
+| `/claude-seo-ai:audit` `:geo` `:fix` `:score` | Superficies públicas — SEO clásico **y** ser citable por motores de respuesta IA | `/plugin marketplace add soyenriquerocha/claude-seo-ai`<br>`/plugin install claude-seo-ai@claude-seo-ai` |
+| `/humanizalo` | Copy de marketing y contenido escrito (EN/ES) | `git clone https://github.com/soyenriquerocha/humanizalo.git ~/.claude/skills/humanizalo` |
 
 Cada skill recomendada entra en la Sección 18 del blueprint **con su comando de instalación** — nombrar una skill que quien construye no puede instalar rompe la promesa de autocontención.
 
@@ -753,7 +753,7 @@ No se rompe nada. Tus blueprints de v1 siguen siendo markdown y siguen sirviendo
 
 ## Contribuir
 
-Las contribuciones son bienvenidas — abre un [issue o PR](https://github.com/Hainrixz/the-architect/issues). Dónde más ayuda:
+Las contribuciones son bienvenidas — abre un [issue o PR](https://github.com/soyenriquerocha/the-architect/issues). Dónde más ayuda:
 
 - **Nuevos shapes** — un tipo de proyecto que los 14 no cubren, en `knowledge/shapes/`
 - **Capabilities** — matrices de decisión más afiladas en `knowledge/capabilities/`
@@ -772,7 +772,7 @@ MIT. Ver [LICENSE](LICENSE).
 
 ---
 
-## Construido por [tododeia.com](https://tododeia.com) · [@soyenriquerocha](https://github.com/Hainrixz)
+## Construido por [tododeia.com](https://tododeia.com) · [@soyenriquerocha](https://github.com/soyenriquerocha)
 
 <!-- marca-agua:inicio -->
 

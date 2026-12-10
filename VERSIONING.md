@@ -44,7 +44,7 @@ and may change in a PATCH.
    install pair is a user-facing contract:
 
    ```
-   /plugin marketplace add Hainrixz/the-architect
+   /plugin marketplace add soyenriquerocha/the-architect
    /plugin install the-architect@soyenriquerocha
    ```
 

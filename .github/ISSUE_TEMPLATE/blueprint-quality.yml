@@ -11,7 +11,7 @@ body:
 
         **Do not paste the whole blueprint.** Paste the section or build step that failed. If it
         is a stale version pin, use the
-        [stale knowledge form](https://github.com/Hainrixz/the-architect/issues/new?template=stale-knowledge.yml)
+        [stale knowledge form](https://github.com/soyenriquerocha/the-architect/issues/new?template=stale-knowledge.yml)
         instead — it is faster.
 
   - type: dropdown

@@ -11,8 +11,8 @@ This is the single most common mistake here. The Architect is the tool that *wri
 it is not a place to store them. v2 writes to `./blueprints/` in **your** working directory, and
 that output belongs in your project's repo, not this one.
 
-- Want to show off a blueprint? → [Discussions › Show and tell](https://github.com/Hainrixz/the-architect/discussions/categories/show-and-tell)
-- Blueprint came out wrong? → [open a blueprint quality issue](https://github.com/Hainrixz/the-architect/issues/new?template=blueprint-quality.yml)
+- Want to show off a blueprint? → [Discussions › Show and tell](https://github.com/soyenriquerocha/the-architect/discussions/categories/show-and-tell)
+- Blueprint came out wrong? → [open a blueprint quality issue](https://github.com/soyenriquerocha/the-architect/issues/new?template=blueprint-quality.yml)
 
 PRs consisting of generated output are closed without review.
 
@@ -32,7 +32,7 @@ PRs consisting of generated output are closed without review.
 
 <!-- Tick every one that applies. -->
 
-- [ ] **New shape** — a file in `knowledge/shapes/` (needs an accepted [new shape issue](https://github.com/Hainrixz/the-architect/issues/new?template=new-shape.yml) first)
+- [ ] **New shape** — a file in `knowledge/shapes/` (needs an accepted [new shape issue](https://github.com/soyenriquerocha/the-architect/issues/new?template=new-shape.yml) first)
 - [ ] **Capability** — new or edited file in `knowledge/capabilities/`
 - [ ] **Runtime track refresh** — version pins in `knowledge/runtime-tracks/`
 - [ ] **Skills registry** — an entry in `knowledge/skills-registry.md`
@@ -47,7 +47,7 @@ PRs consisting of generated output are closed without review.
 ## Checklist
 
 Each item is a rule CI or review will check anyway. The reasoning behind them is in
-[CONTRIBUTING.md](https://github.com/Hainrixz/the-architect/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/soyenriquerocha/the-architect/blob/main/CONTRIBUTING.md).
 
 ### Always
 
